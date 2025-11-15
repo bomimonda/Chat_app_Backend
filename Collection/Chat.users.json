@@ -1,0 +1,30 @@
+[{
+  "_id": {
+    "$oid": "6914a4ed59183bda710484d7"
+  },
+  "name": "Goog",
+  "email": "ry@gmail.com",
+  "password": "12344321",
+  "Image": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6914a51759183bda710484da"
+  },
+  "name": "Sorry",
+  "email": "hop@gmail.com",
+  "password": "12332112",
+  "Image": "",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6914a5a559183bda710484ec"
+  },
+  "name": "Malu",
+  "email": "awr@gmail.com",
+  "password": "12344321",
+  "Image": "",
+  "__v": 0
+}]
